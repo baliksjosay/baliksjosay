@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-20",
+  "repositories": 228,
+  "stars": 108,
+  "basis_points": {
+    "TypeScript": 4672,
+    "HTML": 1727,
+    "JavaScript": 1527,
+    "Python": 873,
+    "Rust": 665,
+    "Other": 536
+  }
+}
