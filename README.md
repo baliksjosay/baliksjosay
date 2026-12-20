@@ -1,64 +1,62 @@
-# 👋 Hi there, I'm Joseph Balikuddembe!
+<p align="center">
+  <img src="./assets/kampala.svg" width="100%" alt="Joseph Balikuddembe — Software engineer and consultant in Kampala, Uganda" />
+</p>
 
-Welcome to my GitHub profile! I'm a passionate **Senior Software Engineer**, **Big Data Engineer**, **DevOps Consultant**, and **Technical Architect** with a focus on building scalable, maintainable, and impactful software systems.
+<p align="center">
+  <a href="https://www.linkedin.com/in/baliksjosay/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="mailto:baliksjosay@gmail.com"><b>Email me</b></a> &nbsp; · &nbsp;
+  <a href="#selected-projects"><b>Projects</b></a> &nbsp; · &nbsp;
+  <a href="#github-activity"><b>GitHub activity</b></a>
+</p>
 
-## 👨‍💻 About Me
+I build software for the people who reconcile mobile money transactions, investigate fraud and run hospitals. Over **nine years** in engineering, I’ve worked on everything from the APIs that move financial data to the screens staff use to review a flagged payment.
 
-- 🚀 Founder & CEO at **Nseera IT Consultancy Limited**
-- 💼 I specialize in **NestJS**, **React**, **Spring Boot**, **microservices architecture**, and **cloud-native solutions**
-- 💻 Expert in **TypeScript**, **Golang**, **Elixir**, and **Bash scripting** for backend systems, infrastructure automation, and cloud orchestration
-- 🗄️ Proficient in **Big Data Engineering**, real-time data pipelines, analytics dashboards, and distributed systems
-- 🖥️ **Linux Systems Expert** — experienced in **Red Hat Enterprise Linux (RHEL/OEL)**, **Ubuntu**, **CentOS**, and server-hardening, automation, and performance tuning
-- ☁️ Strong background in **DevOps**, **CI/CD automation**, and infrastructure management on **GCP**, **AWS**, and **DigitalOcean**
-- 🔒 Advocate for secure, scalable, and traceable backend APIs, infrastructure, and cloud solutions
-- Co-Founder of the javascript community, Uganda.
-- 🌍 Based in **Uganda**
+I lead **Engineering Excellence & Developer Experience at GDExperts**, where I mentor engineers, review architecture and improve how teams test and release software. I also founded **Nseera**, my independent consultancy.
 
-## 🛠️ Tech Stack
+## Selected projects
 
-**Languages & Frameworks:**  
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Golang](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Elixir](https://img.shields.io/badge/-Elixir-6E4C7C?style=flat-square&logo=elixir&logoColor=white) ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+### Products I built and own
 
-**Backend & APIs:**  
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Spring Boot](https://img.shields.io/badge/-SpringBoot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+| Product | What people use it for |
+| :--- | :--- |
+| **[Thrive ERP](https://www.thriveneza.com/)** | Teams manage purchasing, vendor records, approvals and stock across multiple business units. |
+| **[Musawo](https://musawo.thriveneza.com/)** | Clinic staff connect a patient’s visit to the bill, record payments and issue receipts. |
+| **[ThriveCare](https://care.thriveneza.com/)** | Hospitals and health retailers coordinate procurement, inventory, staffing and accounting with clinical operations. |
 
-**Frontend:**  
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+### Work with GDExperts
 
-**Databases & Big Data:**  
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/-MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)  
-Apache Kafka, Apache Spark, ElasticSearch
+- **[GuardAML](https://guardaml.gdexperts.com/)** — I led a rollout of this fraud and anti-money laundering platform. Investigators can trace an alert back to transactions, assign a case and escalate it for review.
+- **Mobile money data** — I delivered a system that replicates mobile money data for integrations with **8+ banks**. I also led work on transaction alerts and agent commission checks.
+- **AlgoMax** — I led the engineering team and helped design the investment platform for government bonds, equities and exchange-traded funds.
 
-**DevOps, Cloud & CI/CD:**  
-![GCP](https://img.shields.io/badge/-Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/-DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)  
-GitHub Actions, GitLab CI, Jenkins, Docker, Kubernetes, Terraform
+### Explore the code
 
-**Linux & Server OS Expertise:**  
-Red Hat Enterprise Linux (RHEL/OEL), Ubuntu Server, CentOS, Debian, Windows
+[**Audio recognition**](https://github.com/baliksjosay/audio_recogition_system) · Python<br>
+How do you identify a song from a short recording? This project collects audio fingerprints and matches samples against a database.
 
-**Analytics & Visualization:**  
-TensorFlow.js, Power BI, Grafana, Metabase
+[**Domain-driven design in Go**](https://github.com/baliksjosay/Go_ddd_parttern_onlineLiquorshop) · Go<br>
+An online shop example that separates domain rules into aggregates, entities, value objects and services.
 
-**Other Tools:**  
-Keycloak, Swagger, Figma
+[**WebSocket pub/sub**](https://github.com/baliksjosay/nodejs_websocket) · Node.js<br>
+A small example of how a server routes messages from publishers to connected subscribers.
 
-## 📊 Current Focus
+## GitHub activity
 
-- Designing and deploying **cloud-native SaaS systems** on **GCP**, **AWS**, and **DigitalOcean**
-- Architecting **real-time data pipelines and dashboards** for operational monitoring and business analytics
-- Implementing **AI/ML solutions for intelligent data categorization and anomaly detection**
-- Leading **DevOps, CI/CD pipeline optimization, infrastructure as code (IaC)**, and server security hardening
-- Automating infrastructure, server maintenance, and cloud provisioning through **Bash scripting**
-- Managing **Linux server infrastructures** for enterprise deployments across **RHEL/OEL**, **Ubuntu**, and **CentOS** environments
+[![GitHub contributions, active days, public repositories and stars, with a weekly activity chart](./assets/activity.svg)](https://github.com/baliksjosay?tab=repositories)
 
-## 📬 Let's Connect
+<sub>Activity covers the last 365 days. Contributions include private activity reported by GitHub. Repository and star counts cover public repositories only. Updated weekly.</sub>
 
-- 🌐 [www.nseera.com](https://www.nseera.com)
-- 📧 baliksjosay@gmail.com
-- 📝 [LinkedIn](https://www.linkedin.com/in/baliksjosay/)
+## Tools I work with
 
----
+| Area | Technologies |
+| :--- | :--- |
+| APIs and services | TypeScript, Node.js, NestJS, Go, Java, Spring Boot |
+| Web applications | React, Next.js, Tailwind CSS |
+| Databases and pipelines | PostgreSQL, MySQL, MongoDB, Redis, Kafka, Apache NiFi |
+| Deployment and monitoring | Linux, Bash, AWS, Docker, Kubernetes, GitHub Actions, Jenkins, Elastic Stack |
 
-> “**Code should be clean, scalable, and resilient — because great systems outlive their developers.**”
+## Community and consulting
 
-Thanks for passing by! ⭐️
+I helped start **JavaScript Community Uganda** in 2018. Today I lead a community of **about 7,000 members** where developers share what they’ve learned, find mentors and meet other engineers.
+
+I’m open to consulting, contract and full-time roles. [Tell me what you’re building](mailto:baliksjosay@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/baliksjosay/).
