@@ -42,9 +42,11 @@ A small example of how a server routes messages from publishers to connected sub
 
 ## GitHub activity
 
+![All-time contributions, current and longest streaks, and most used languages](./assets/summary.svg)
+
 [![GitHub contributions, active days, public repositories and stars, with a weekly activity chart](./assets/activity.svg)](https://github.com/baliksjosay?tab=repositories)
 
-<sub>Activity covers the last 365 days. Contributions include private activity reported by GitHub. Repository and star counts cover public repositories only. Updated weekly.</sub>
+<sub>Updated daily. Contributions include private activity counted by GitHub. Language shares are based on bytes in my public repositories, excluding forks. Repository and star counts include all public repositories I own.</sub>
 
 ## Tools I work with
 
