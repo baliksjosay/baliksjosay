@@ -15,6 +15,10 @@ I lead **Engineering Excellence & Developer Experience at GDExperts**, where I m
 
 ## Selected projects
 
+### [Azima Leo](https://azimaleo.com/) · Financing in Uganda
+
+Borrowers can compare loans and installment plans for assets. Lenders and savings cooperatives (SACCOs) can manage credit, while businesses can explore equity and revenue-sharing options.
+
 ### Products I built and own
 
 | Product | What people use it for |
