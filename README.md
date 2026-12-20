@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <strong>Rust &nbsp; · &nbsp; TypeScript &nbsp; · &nbsp; Go &nbsp; · &nbsp; Java &nbsp; · &nbsp; Python</strong><br><br>
   <a href="https://www.linkedin.com/in/baliksjosay/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
   <a href="mailto:baliksjosay@gmail.com"><b>Email me</b></a> &nbsp; · &nbsp;
   <a href="#selected-projects"><b>Projects</b></a> &nbsp; · &nbsp;
@@ -56,7 +57,8 @@ A small example of how a server routes messages from publishers to connected sub
 
 | Area | Technologies |
 | :--- | :--- |
-| APIs and services | TypeScript, Node.js, NestJS, Go, Java, Spring Boot |
+| Programming languages | **Rust**, TypeScript, JavaScript, Go, Java, Python |
+| APIs and services | Node.js, NestJS, Spring Boot |
 | Web applications | React, Next.js, Tailwind CSS |
 | Databases and pipelines | PostgreSQL, MySQL, MongoDB, Redis, Kafka, Apache NiFi |
 | Deployment and monitoring | Linux, Bash, AWS, Docker, Kubernetes, GitHub Actions, Jenkins, Elastic Stack |
