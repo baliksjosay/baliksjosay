@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 265" width="1000" height="265" font-family="Arial, sans-serif">
 <rect width="1000" height="265" rx="20" fill="#0c203b"/>
-<text x="125" y="62" fill="#fff" font-size="43" font-weight="bold" text-anchor="middle">15,360</text>
+<text x="125" y="62" fill="#fff" font-size="43" font-weight="bold" text-anchor="middle">15,361</text>
 <text x="125" y="94" fill="#bcd6e5" font-size="22" text-anchor="middle">Past 365 days</text>
 <text x="375" y="62" fill="#fff" font-size="43" font-weight="bold" text-anchor="middle">285</text>
 <text x="375" y="94" fill="#bcd6e5" font-size="22" text-anchor="middle">Active days</text>
